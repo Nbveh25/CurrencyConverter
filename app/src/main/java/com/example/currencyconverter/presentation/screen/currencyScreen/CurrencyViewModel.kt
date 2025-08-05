@@ -4,8 +4,6 @@ import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import com.example.currencyconverter.domain.usecase.GetAvailableCurrenciesUseCase
 import com.example.currencyconverter.domain.usecase.GetRatesUseCase
-import com.example.currencyconverter.presentation.item.CurrencyItem
-import com.example.currencyconverter.presentation.item.toItem
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow

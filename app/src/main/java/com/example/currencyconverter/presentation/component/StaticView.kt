@@ -120,6 +120,11 @@ fun CurrencyListItem(
                 Column {
                     Text(text = currencyItem.currencyCode)
                     Text(text = currencyItem.currencyName)
+                    Text(
+                        text = "Balance: %.2f".format(currencyItem.balance),
+                        style = MaterialTheme.typography.bodySmall,
+                        color = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.6f)
+                    )
                 }
             }
 

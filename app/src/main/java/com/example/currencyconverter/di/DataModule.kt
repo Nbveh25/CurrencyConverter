@@ -26,8 +26,11 @@ import java.io.FileOutputStream
 class DataModule {
 
     @Provides
-    fun provideRateRepository(ratesService: RatesService): RateRepository {
-        return RateRepositoryImpl(ratesService)
+    fun provideRateRepository(
+        accountDao: AccountDao,
+        ratesService: RatesService
+    ): RateRepository {
+        return RateRepositoryImpl(accountDao, ratesService)
     }
 
     @Provides

@@ -8,9 +8,11 @@ data class RateDto(
 fun RateDto.toCurrencyDto(
     flagUrl: String,
     currencyName: String,
+    balance: Double
 ) = CurrencyDto(
     flagUrl = flagUrl,
     currencyCode = currency,
     currencyName = currencyName,
-    value = value
+    value = value,
+    balance = balance
 )

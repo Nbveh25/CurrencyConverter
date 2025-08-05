@@ -7,6 +7,7 @@ class CurrencyModel(
     val flagUrl: String,
     val currencyCode: String,
     val currencyName: String,
+    val balance: Double,
     val value: Double
 )
 
